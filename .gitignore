@@ -1,0 +1,11 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+chroma_db/
+demo_data/
+.pytest_cache/
+.vscode/
+.DS_Store
+Thumbs.db

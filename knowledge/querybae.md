@@ -1,0 +1,3 @@
+- orders has no country column. The country of an order means the customer's country: join orders.customer_id to customers.customer_id and use customers.country.
+- freight is stored once per order; don't join order_details when summing it.
+- Order value is order_details.quantity * order_details.unit_price.

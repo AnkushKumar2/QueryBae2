@@ -1,0 +1,14 @@
+services:
+  querybae:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file: .env
+    environment:
+      CHROMA_DIR: /data/chroma_db
+      DEMO_DIR: /data/demo
+    volumes:
+      - querybae-data:/data        # keeps your search index between restarts
+    restart: unless-stopped
+volumes:
+  querybae-data:
